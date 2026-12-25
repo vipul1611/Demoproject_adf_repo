@@ -140,7 +140,7 @@
 									{
 										"type": "Query",
 										"text": {
-											"value": "Update ctrl.audit_log \nset status='FAILED', end_time = SYSUTCDATETIME()\nwhere adf_run_id=@{pipeline().parameters.adf_run_id}\nand table_id = @{item().table_id}",
+											"value": "Update ctrl.audit_log \nset status='FAILED', end_time = SYSUTCDATETIME()\nwhere adf_run_id='@{pipeline().parameters.adf_run_id}'\nand table_id = @{item().table_id}",
 											"type": "Expression"
 										}
 									}
@@ -159,7 +159,7 @@
 			},
 			"adf_run_id": {
 				"type": "string",
-				"defaultValue": "a4"
+				"defaultValue": "a5"
 			}
 		},
 		"variables": {
